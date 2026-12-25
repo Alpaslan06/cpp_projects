@@ -28,7 +28,7 @@ Throughout these projects, the focus is on:
 | Project | Name | Status |
 |---|---|---|
 | 01 | Equipment Inventory System | Completed |
-| 02 | Maintenance Tracking System | Planned |
+| 02 | Maintenance Tracking System | Completed |
 | 03 | Coming Soon | Planned |
 | 04 | Coming Soon | Planned |
 | 05 | Coming Soon | Planned |
@@ -85,7 +85,7 @@ Bu projeler boyunca odaklanacağımız konular:
 | Proje | Adı | Durum |
 |---|---|---|
 | 01 | Equipment Inventory System | Tamamlandı |
-| 02 | Maintenance Tracking System | Planlandı |
+| 02 | Maintenance Tracking System | Tamamlandı |
 | 03 | Yakında | Planlandı |
 | 04 | Yakında | Planlandı |
 | 05 | Yakında | Planlandı |
